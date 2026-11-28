@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Pablo Cabrera — videos, practical tips, RV travel, and creative projects.">
+  <title>Pablo Cabrera | Videos, Tips & Projects</title>
+  <style>
+    :root{--bg:#0f0f0f;--panel:#1b1b1b;--panel2:#242424;--text:#fff;--muted:#bdbdbd;--red:#ff0033;--line:#333}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}header{position:sticky;top:0;z-index:10;background:rgba(15,15,15,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:.7px;font-size:1.05rem}.brand span{color:var(--red)}.navlinks{display:flex;gap:22px;color:#ddd;font-size:.92rem}.navlinks a:hover{color:var(--red)}.menu{display:none;background:none;color:white;border:1px solid #555;border-radius:8px;padding:8px 11px}
+    .hero{padding:88px 0 76px;background:radial-gradient(ellipse at 85% 20%,rgba(255,0,51,.22),transparent 38%),linear-gradient(135deg,#171717,#090909)}.eyebrow{color:#ff5574;text-transform:uppercase;font-weight:800;letter-spacing:2px;font-size:.78rem}h1{font-size:clamp(2.8rem,7vw,5.7rem);line-height:.98;letter-spacing:-3px;margin:14px 0 22px;max-width:850px}h1 span{color:var(--red)}.intro{font-size:1.15rem;color:#d0d0d0;max-width:650px;margin:0 0 30px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:8px;font-weight:800;transition:.2s;border:1px solid transparent}.btn:hover{transform:translateY(-2px)}.primary{background:var(--red);color:white}.secondary{border-color:#555;background:#202020}
+    section{padding:66px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}h2{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.1;margin:0 0 8px}.sub{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:23px;min-height:190px;display:flex;flex-direction:column;align-items:flex-start}.icon{width:46px;height:46px;border-radius:12px;background:#35131c;color:#ff5574;display:grid;place-items:center;font-size:1.35rem;margin-bottom:17px}.card h3{margin:0 0 8px;font-size:1.18rem}.card p{margin:0 0 18px;color:var(--muted);font-size:.95rem}.card a.link{color:#ff5574;font-weight:800;margin-top:auto}
+    .featured{background:#171717;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.video-box{background:#202020;border:1px solid #393939;border-radius:14px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:25px}.video-box p{color:var(--muted);margin:8px 0 0}.video-mark{font-size:3.2rem;color:var(--red)}
+    .video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#080808;border:1px solid #393939;border-radius:14px;overflow:hidden}.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-note{font-size:.9rem;color:var(--muted);margin:12px 0 0}.featured-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.featured-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}.featured-card h3{margin:0 0 8px}.featured-card p{color:var(--muted);font-size:.93rem;margin:0 0 15px}.featured-card a{color:#ff5574;font-weight:800}.placeholder{border:1px dashed #555;border-radius:10px;padding:18px;text-align:center;color:#aaa;font-size:.9rem}
+    .repo{background:linear-gradient(145deg,#202020,#151515);border:1px solid #3a3a3a;border-radius:16px;padding:26px;display:flex;gap:20px;align-items:flex-start}.repo .icon{flex-shrink:0;background:#292929;color:white}.repo h3{margin:0 0 7px}.repo p{color:var(--muted);margin:0 0 18px}.tag{display:inline-block;border:1px solid #555;border-radius:30px;padding:4px 10px;color:#ddd;font-size:.78rem;margin:0 6px 8px 0}.about{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}.about-panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px}.about-panel p{color:var(--muted)}.bigquote{font-size:1.6rem;font-weight:800;line-height:1.3}.bigquote span{color:var(--red)}footer{border-top:1px solid var(--line);padding:28px 0;color:#aaa;font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.social{display:flex;gap:18px}.social a:hover{color:#ff5574}
+    @media(max-width:760px){.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#151515;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.navlinks.open{display:flex}.menu{display:block}.hero{padding:68px 0 60px}h1{letter-spacing:-1.8px}.grid,.featured-grid{grid-template-columns:1fr}.section-head{display:block}.video-box{align-items:flex-start;flex-direction:column}.about{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main navigation">
+  <a class="brand" href="#home">PABLO <span>CABRERA</span></a>
+  <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+  <div class="navlinks"><a href="#videos">Videos</a><a href="#featured">Featured</a><a href="#tips">Tips</a><a href="#projects">Projects</a><a href="#about">About</a></div>
+</nav></div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap"><div class="eyebrow">Welcome to my corner of the internet</div><h1>WATCH. LEARN.<br><span>EXPLORE.</span></h1><p class="intro">I'm Pablo Cabrera. Find my videos, useful tips, RV and travel content, and projects I'm building — all in one place.</p><div class="actions"><a class="btn primary" href="https://www.youtube.com/@pablocabrera-l6k" target="_blank" rel="noopener">▶ Visit my YouTube</a><a class="btn secondary" href="https://github.com/pablocabrera67" target="_blank" rel="noopener">⌘ Explore my GitHub</a></div></div></section>
+
+  <section id="videos"><div class="wrap"><div class="section-head"><div><h2>Latest uploads</h2><p class="sub">This playlist is connected to your channel's uploads and refreshes as you publish new videos.</p></div><a class="btn secondary" href="https://www.youtube.com/@pablocabrera-l6k/videos" target="_blank" rel="noopener">See all videos ↗</a></div>
+    <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUfnC323wB8x28vj1uFvhMdg" title="Pablo Cabrera latest YouTube uploads" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <p class="video-note">The latest-upload player is powered by your channel's YouTube uploads playlist. New public uploads should appear automatically; no API key is required.</p>
+  </div></section>
+
+  <section class="featured" id="featured"><div class="wrap"><div class="section-head"><div><h2>Featured videos</h2><p class="sub">Your hand-picked videos get their own spotlight here.</p></div></div>
+    <div class="featured-grid" id="featured-videos">
+      <article class="featured-card"><div class="placeholder">Featured video slot 1</div><h3>Choose a video to feature</h3><p>Add a YouTube video ID and title in the FEATURED_VIDEOS list near the bottom of index.html.</p><a href="https://www.youtube.com/@pablocabrera-l6k" target="_blank" rel="noopener">Browse your channel ↗</a></article>
+      <article class="featured-card"><div class="placeholder">Featured video slot 2</div><h3>Choose another favorite</h3><p>Highlight a review, tutorial, trip, or important channel update.</p><a href="https://www.youtube.com/@pablocabrera-l6k" target="_blank" rel="noopener">Browse your channel ↗</a></article>
+      <article class="featured-card"><div class="placeholder">Featured video slot 3</div><h3>Give a project a spotlight</h3><p>Feature a video about one of your GitHub projects or RV Trip Planner.</p><a href="https://www.youtube.com/@pablocabrera-l6k" target="_blank" rel="noopener">Browse your channel ↗</a></article>
+    </div>
+  </div></section>
+
+  <section id="tips"><div class="wrap"><div class="section-head"><div><h2>Tips, guides & more</h2><p class="sub">Practical ideas and helpful information, organized in one spot.</p></div></div><div class="grid">
+    <article class="card"><div class="icon">🚐</div><h3>RV & Camping Tips</h3><p>RV setup, storage, camping advice, resort reviews, and lessons learned on the road.</p><a class="link" href="https://www.youtube.com/@pablocabrera-l6k" target="_blank" rel="noopener">Explore videos ↗</a></article>
+    <article class="card"><div class="icon">🧭</div><h3>Travel Planning</h3><p>Trip ideas, route planning, travel tools, and resources for your next adventure.</p><a class="link" href="https://pablocabrera67.github.io/rv-trip-planner/" target="_blank" rel="noopener">Open RV Trip Planner ↗</a></article>
+    <article class="card"><div class="icon">💡</div><h3>Technology & Tutorials</h3><p>Useful walkthroughs, recommendations, tech tips, and things worth sharing.</p><a class="link" href="https://www.youtube.com/@pablocabrera-l6k" target="_blank" rel="noopener">Watch tutorials ↗</a></article>
+  </div></div></section>
+
+  <section id="projects"><div class="wrap"><div class="section-head"><div><h2>Projects & GitHub</h2><p class="sub">Tools and projects I'm creating and sharing.</p></div></div><div class="repo"><div class="icon">⌘</div><div style="flex:1"><div class="eyebrow">Featured project</div><h3>RV Trip Planner</h3><p>Plan an RV adventure with a dedicated trip-planning website. Check out the live project or browse the source code on GitHub.</p><span class="tag">RV Travel</span><span class="tag">Trip Planning</span><span class="tag">Web Project</span><div class="actions" style="margin-top:12px"><a class="btn primary" href="https://pablocabrera67.github.io/rv-trip-planner/" target="_blank" rel="noopener">Open live project ↗</a><a class="btn secondary" href="https://github.com/pablocabrera67/rv-trip-planner" target="_blank" rel="noopener">View repository ↗</a></div></div></div><p class="sub" style="margin-top:18px">More projects will be added here as they launch.</p><a class="link" style="color:#ff5574;font-weight:800" href="https://github.com/pablocabrera67" target="_blank" rel="noopener">View all my GitHub projects ↗</a></div></section>
+
+  <section class="featured" id="about"><div class="wrap about"><div><div class="eyebrow">A little about this page</div><h2 style="margin:10px 0 16px">One link. Everything I'm creating.</h2><p class="sub">This is the home base for my content and projects. Whether you're here for RV and travel ideas, helpful tips, videos, or something I'm building, you'll find it here.</p></div><div class="about-panel"><div class="bigquote">Keep exploring.<br>Keep learning.<br><span>Keep creating.</span></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><div>© <span id="year"></span> Pablo Cabrera. All rights reserved.</div><div class="social"><a href="https://www.youtube.com/@pablocabrera-l6k" target="_blank" rel="noopener">YouTube</a><a href="https://github.com/pablocabrera67" target="_blank" rel="noopener">GitHub</a></div></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  /* MANUAL FEATURED VIDEOS:
+     Add up to 3 entries below. Use the ID after v= in a YouTube video URL.
+     Example: { title: 'My RV storage guide', id: 'dQw4w9WgXcQ', description: 'A practical guide to RV storage.' }
+     Save index.html and push the change to GitHub to update the website.
+  */
+  const FEATURED_VIDEOS = [
+    // { title: 'Video title', id: 'YOUTUBE_VIDEO_ID', description: 'Short description.' },
+  ];
+  if (FEATURED_VIDEOS.length) {
+    const container = document.getElementById('featured-videos');
+    container.innerHTML = FEATURED_VIDEOS.slice(0, 3).map((video) => `
+      <article class="featured-card">
+        <div class="video-frame" style="margin-bottom:14px"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(video.id)}" title="${String(video.title).replace(/[&<>\"]/g, '')}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+        <h3>${String(video.title).replace(/[&<>\"]/g, '')}</h3><p>${String(video.description || '').replace(/[&<>\"]/g, '')}</p>
+        <a href="https://www.youtube.com/watch?v=${encodeURIComponent(video.id)}" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+      </article>`).join('');
+  }
+</script>
+</body>
+</html>
